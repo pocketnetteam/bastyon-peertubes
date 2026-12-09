@@ -1082,14 +1082,16 @@
       ]
     },
     "s75": {
-      "archived": false,
+      "archived": [
+        "ar01"
+      ],
       "list": [
         {
           "host": "peertube3502.pocketnet.app",
           "ip": "185.148.146.11",
           "upload": false,
           "special": true,
-          "online": true
+          "online": false
         }
       ]
     },
